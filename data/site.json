@@ -1,0 +1,72 @@
+{
+  "mark": "统",
+  "kicker": "作战手册 · 毛选方法线 02",
+  "title": "毛泽东文集(1-8卷) · 作战手册",
+  "subtitle": "毛泽东 · 统筹兼顾 / 分清矛盾 / 留余地实事求是",
+  "description": "《毛泽东文集（1-8卷）》实战拆书：给一人多岗英语老师与二娃妈妈的统筹-留余地方法册。分清问题、解剖麻雀、计划留余地、实事求是复盘。",
+  "color": "#7a5a3a",
+  "stats": [
+    "5 张作战页",
+    "统筹 / 麻雀 / 留余地",
+    "Markdown + HTML + Mermaid",
+    "原句与改写分开标"
+  ],
+  "hero": {
+    "eyebrow": "统筹兼顾 · 计划留余地",
+    "title": "分清问题再动手，计划永远留 20% 余地",
+    "lead": "《毛泽东文集（1-8卷）》实战拆书——给一人多岗英语老师与二娃妈妈的方法手册。只取统筹、分清矛盾、小样本与实事求是复盘。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制统筹—留余地卡",
+      "href": "#/page/content/02-action-cards.md"
+    },
+    "cardTag": "统筹留余地",
+    "cardTitle": "分清 + 小样本 + 留余地",
+    "cardDesc": "不全线开战：先分清问题类型，拿一个小样本试清楚，承诺和排期都留余地。",
+    "points": [
+      "分清三格",
+      "解剖麻雀",
+      "20%余地"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、统筹兼顾、分清矛盾、留余地与避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 4 张图",
+      "title": "统筹留余地",
+      "desc": "分清问题、解剖麻雀、留20%余地、主副线排期。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "统筹—留余地卡",
+      "desc": "分清三格、麻雀样本、20%余地、一行复盘。",
+      "href": "content/02-action-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 实战剧本",
+      "title": "内线/课堂/经营剧本",
+      "desc": "分清再处理、小样本迭代、承诺留余地。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "本地EPUB元数据、篇目核对与改写边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"分清问题\"] --> B[\"小样本试\"]\n  B --> C[\"留余地执行\"]\n  C --> D[\"实事求是复盘\"]\n  D --> A",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-action-cards.md\">统筹—留余地卡</a>，把本周排期改成主线1条+副线2条；任何加量先问“这周能留20%余地吗”。",
+  "sidebarFoot": "统筹留余地方法 · 毛选02<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《毛泽东文集(1-8卷)》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
